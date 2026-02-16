@@ -85,7 +85,7 @@
                 <td rowspan="2"><button class="botao" style="height: 106px;" onclick="calcular()" >=</button></td>
             </tr>
             <tr>
-                <td colspan="2"><button class="botao" style="width: 106px;" onclick="insert('0 ')">0</button></td>
+                <td colspan="2"><button class="botao" style="width: 106px;" onclick="insert('0')">0</button></td>
                 <td><button class="botao"onclick="insert('.')">.</button></td>
                
  
@@ -110,7 +110,7 @@
         function calcular()
         {
             var resultado = document.getElementById('Resultado').innerHTML;
-            if(Resultado)
+            if(resultado)
             {
                 document.getElementById('Resultado').innerHTML = eval(resultado);
             }
@@ -120,5 +120,6 @@
         }
        
 
-   </body>
+   </script>
+</body>
 </html>
